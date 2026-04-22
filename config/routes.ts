@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -35,6 +35,12 @@
 		name: 'RandomUser',
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
+	},
+	{
+		path: '/khoa-hoc',
+		name: 'Quản lý khóa học',
+		component: './Course',
+		icon: 'BookOutlined',
 	},
 
 	// DANH MUC HE THONG
