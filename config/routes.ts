@@ -42,6 +42,47 @@ export default [
 		component: './Course',
 		icon: 'BookOutlined',
 	},
+	{
+		path: '/blog',
+		name: 'Blog',
+		icon: 'ReadOutlined',
+		routes: [
+			{
+				path: '/blog/home',
+				name: 'Trang chủ Blog',
+				component: './Blog/Home',
+			},
+			{
+				path: '/blog/detail/:slug',
+				name: 'Chi tiết',
+				component: './Blog/Detail',
+				hideInMenu: true,
+			},
+			{
+				path: '/blog/about',
+				name: 'Giới thiệu',
+				component: './Blog/About',
+			},
+		]
+	},
+	{
+		path: '/admin/blog',
+		name: 'Quản lý Blog',
+		icon: 'EditOutlined',
+		routes: [
+			{
+				path: '/admin/blog/articles',
+				name: 'Bài viết',
+				component: './Blog/Admin/Article',
+			},
+			{
+				path: '/admin/blog/tags',
+				name: 'Thẻ (Tags)',
+				component: './Blog/Admin/Tag',
+			},
+		]
+	},
+
 
 	// DANH MUC HE THONG
 	// {
